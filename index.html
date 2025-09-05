@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Information Portal</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+            background-color: #f5f5f5;
+            color: #333;
+        }
+        .container {
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 30px;
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #2c3e50;
+            text-align: center;
+        }
+        .info-box {
+            background-color: #f8f9fa;
+            border-left: 4px solid #3498db;
+            padding: 20px;
+            margin: 30px 0;
+            border-radius: 0 4px 4px 0;
+        }
+        .phish-message {
+            background-color: #fff3cd;
+            border: 1px solid #ffeaa7;
+            padding: 20px;
+            border-radius: 5px;
+            margin-top: 30px;
+            display: none;
+        }
+        .link {
+            color: #2980b9;
+            text-decoration: underline;
+            cursor: pointer;
+        }
+        .contact {
+            font-weight: bold;
+            color: #c0392b;
+        }
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+            font-size: 0.9em;
+            color: #7f8c8d;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Company Information Portal</h1>
+        
+        <div class="info-box">
+            <p>Welcome to our corporate information system. Here you can find important updates and announcements regarding company policies and procedures.</p>
+            <p>For the latest security guidelines and updates, please <span class="link" onclick="showMessage()">click here for more information</span>.</p>
+        </div>
+        
+        <div class="phish-message" id="phishMessage">
+            <h2>Security Notice</h2>
+            <p>You fell for the phish simulation by Sarah as a part of the AP CSP curriculum.</p>
+            <p>Please contact <span class="contact">Mr. Rohit</span> for more information.</p>
+        </div>
+        
+        <div class="footer">
+            <p>© 2023 Company Information System. All rights reserved.</p>
+        </div>
+    </div>
+
+    <script>
+        function showMessage() {
+            document.getElementById('phishMessage').style.display = 'block';
+        }
+    </script>
+</body>
+</html>
